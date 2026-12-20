@@ -1,0 +1,478 @@
+{
+  "20261220": {
+    "SCHR (-47.24, -72.59)": {
+      "punto": "SCHR",
+      "latitud": -47.24,
+      "longitud": -72.59,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_con_nubosidad": 9.3,
+          "uv_bruto": 0.2334
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "18:00",
+          "hora_utc": "2026-12-21 21:00",
+          "uvi_con_nubosidad": 1.9,
+          "uv_bruto": 0.0487
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "12:00",
+          "hora_utc": "2026-12-22 15:00",
+          "uvi_con_nubosidad": 3.7,
+          "uv_bruto": 0.0929
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-23 17:00",
+          "uvi_con_nubosidad": 7.3,
+          "uv_bruto": 0.1834
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "15:00",
+          "hora_utc": "2026-12-24 18:00",
+          "uvi_con_nubosidad": 4.7,
+          "uv_bruto": 0.1167
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_despejado": 10.1,
+          "uvucs_bruto": 0.2531
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_despejado": 10.3,
+          "uvucs_bruto": 0.2576
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-22 17:00",
+          "uvi_despejado": 9.7,
+          "uvucs_bruto": 0.2423
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-23 17:00",
+          "uvi_despejado": 9.7,
+          "uvucs_bruto": 0.2426
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_despejado": 9.5,
+          "uvucs_bruto": 0.2371
+        }
+      }
+    },
+    "SCNT (-51.72, -72.50)": {
+      "punto": "SCNT",
+      "latitud": -51.72,
+      "longitud": -72.5,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "12:00",
+          "hora_utc": "2026-12-20 15:00",
+          "uvi_con_nubosidad": 6.5,
+          "uv_bruto": 0.1628
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_con_nubosidad": 7.6,
+          "uv_bruto": 0.1892
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-22 16:00",
+          "uvi_con_nubosidad": 1.9,
+          "uv_bruto": 0.0481
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "15:00",
+          "hora_utc": "2026-12-23 18:00",
+          "uvi_con_nubosidad": 4.7,
+          "uv_bruto": 0.1168
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "15:00",
+          "hora_utc": "2026-12-24 18:00",
+          "uvi_con_nubosidad": 7.4,
+          "uv_bruto": 0.1858
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_despejado": 8.7,
+          "uvucs_bruto": 0.2163
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_despejado": 9.0,
+          "uvucs_bruto": 0.2238
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-22 17:00",
+          "uvi_despejado": 8.7,
+          "uvucs_bruto": 0.218
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-23 17:00",
+          "uvi_despejado": 8.4,
+          "uvucs_bruto": 0.2098
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_despejado": 8.2,
+          "uvucs_bruto": 0.2052
+        }
+      }
+    },
+    "SCCI (-53.00, -70.85)": {
+      "punto": "SCCI",
+      "latitud": -53.0,
+      "longitud": -70.85,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_con_nubosidad": 7.0,
+          "uv_bruto": 0.1748
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_con_nubosidad": 8.1,
+          "uv_bruto": 0.2021
+        },
+        "dia3": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "09:00",
+          "hora_utc": "2026-12-23 12:00",
+          "uvi_con_nubosidad": 2.0,
+          "uv_bruto": 0.0504
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-23 17:00",
+          "uvi_con_nubosidad": 7.9,
+          "uv_bruto": 0.1967
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_con_nubosidad": 7.4,
+          "uv_bruto": 0.1857
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_despejado": 8.3,
+          "uvucs_bruto": 0.2067
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_despejado": 8.3,
+          "uvucs_bruto": 0.2083
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-22 17:00",
+          "uvi_despejado": 8.6,
+          "uvucs_bruto": 0.2138
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-23 17:00",
+          "uvi_despejado": 8.0,
+          "uvucs_bruto": 0.2003
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_despejado": 8.0,
+          "uvucs_bruto": 0.2004
+        }
+      }
+    },
+    "SCFM (-53.07, -70.08)": {
+      "punto": "SCFM",
+      "latitud": -53.07,
+      "longitud": -70.08,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_con_nubosidad": 5.5,
+          "uv_bruto": 0.1375
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_con_nubosidad": 8.3,
+          "uv_bruto": 0.2074
+        },
+        "dia3": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "09:00",
+          "hora_utc": "2026-12-23 12:00",
+          "uvi_con_nubosidad": 2.0,
+          "uv_bruto": 0.0497
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-23 16:00",
+          "uvi_con_nubosidad": 7.7,
+          "uv_bruto": 0.192
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_con_nubosidad": 7.4,
+          "uv_bruto": 0.1855
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_despejado": 8.2,
+          "uvucs_bruto": 0.2058
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_despejado": 8.3,
+          "uvucs_bruto": 0.2084
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-22 17:00",
+          "uvi_despejado": 8.6,
+          "uvucs_bruto": 0.2144
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-23 17:00",
+          "uvi_despejado": 8.0,
+          "uvucs_bruto": 0.2
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_despejado": 8.1,
+          "uvucs_bruto": 0.2013
+        }
+      }
+    },
+    "SCGZ (-54.93, -67.64)": {
+      "punto": "SCGZ",
+      "latitud": -54.93,
+      "longitud": -67.64,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-20 16:00",
+          "uvi_con_nubosidad": 5.0,
+          "uv_bruto": 0.1238
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_con_nubosidad": 5.9,
+          "uv_bruto": 0.1472
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-22 17:00",
+          "uvi_con_nubosidad": 6.6,
+          "uv_bruto": 0.164
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "12:00",
+          "hora_utc": "2026-12-23 15:00",
+          "uvi_con_nubosidad": 5.3,
+          "uv_bruto": 0.1336
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-24 17:00",
+          "uvi_con_nubosidad": 7.2,
+          "uv_bruto": 0.1804
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-20 17:00",
+          "uvi_despejado": 7.7,
+          "uvucs_bruto": 0.1934
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-21 17:00",
+          "uvi_despejado": 8.2,
+          "uvucs_bruto": 0.2055
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "14:00",
+          "hora_utc": "2026-12-22 17:00",
+          "uvi_despejado": 8.1,
+          "uvucs_bruto": 0.2035
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-23 16:00",
+          "uvi_despejado": 7.8,
+          "uvucs_bruto": 0.1952
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-24 16:00",
+          "uvi_despejado": 7.7,
+          "uvucs_bruto": 0.1936
+        }
+      }
+    },
+    "SCRM (-62.17, -58.91)": {
+      "punto": "SCRM",
+      "latitud": -62.17,
+      "longitud": -58.91,
+      "max_con_nubosidad": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-20 16:00",
+          "uvi_con_nubosidad": 7.7,
+          "uv_bruto": 0.1937
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-21 16:00",
+          "uvi_con_nubosidad": 6.7,
+          "uv_bruto": 0.1684
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-22 16:00",
+          "uvi_con_nubosidad": 7.6,
+          "uv_bruto": 0.1903
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "12:00",
+          "hora_utc": "2026-12-23 15:00",
+          "uvi_con_nubosidad": 7.4,
+          "uv_bruto": 0.1845
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-24 16:00",
+          "uvi_con_nubosidad": 7.0,
+          "uv_bruto": 0.1756
+        }
+      },
+      "max_cielo_despejado": {
+        "dia1": {
+          "fecha_local": "2026-12-20",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-20 16:00",
+          "uvi_despejado": 8.0,
+          "uvucs_bruto": 0.1991
+        },
+        "dia2": {
+          "fecha_local": "2026-12-21",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-21 16:00",
+          "uvi_despejado": 8.4,
+          "uvucs_bruto": 0.2097
+        },
+        "dia3": {
+          "fecha_local": "2026-12-22",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-22 16:00",
+          "uvi_despejado": 8.7,
+          "uvucs_bruto": 0.217
+        },
+        "dia4": {
+          "fecha_local": "2026-12-23",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-23 16:00",
+          "uvi_despejado": 8.7,
+          "uvucs_bruto": 0.2166
+        },
+        "dia5": {
+          "fecha_local": "2026-12-24",
+          "hora_local": "13:00",
+          "hora_utc": "2026-12-24 16:00",
+          "uvi_despejado": 8.3,
+          "uvucs_bruto": 0.2078
+        }
+      }
+    }
+  }
+}
